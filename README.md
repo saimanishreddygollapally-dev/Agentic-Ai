@@ -183,21 +183,6 @@ The assistant generates:
 
 ---
 
-# 📈 Future Improvements
-
-- Reviewer Agent for automated code review
-- Iterative feedback loop between Coder and Reviewer
-- Retrieval-Augmented Generation (RAG)
-- Multi-language code generation
-- Unit test generation
-- GitHub repository integration
-- Docker support
-- CI/CD pipeline
-- Sandboxed code execution
-- Long-term conversational memory
-
----
-
 # 🎯 Skills Demonstrated
 
 - Multi-Agent AI Systems
